@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "cacingan",
-  "huruf_pertama": "c",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "sumber": "KBBI v6.1.0 wordlist",
-  "status_definisi": "perlu-verifikasi-entri-resmi"
-}
+{"kata":"cacingan","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
